@@ -2,7 +2,6 @@
 
 <h1 align="center">Nour Ben Hnia</h1>
 
-<p align="center">I hand boring work to machines,<br>then check if they got it right.</p>
 
 <br>
 
