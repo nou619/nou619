@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26" width="26" height="26"><style>
+.tw{animation:tw 2.6s steps(2,jump-none) infinite}
+.bob{animation:bob 2.4s steps(1) infinite}
+.sway{animation:sway 3.6s steps(1) infinite}
+.blink{animation:blink 4.6s steps(1) infinite}
+.tap{animation:bob .5s steps(1) infinite}
+.puff{animation:puff 3s steps(6) infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+@keyframes sway{0%,100%{transform:translateX(0)}25%{transform:translateX(3px)}75%{transform:translateX(-3px)}}
+@keyframes blink{0%,100%{opacity:0}94%{opacity:1}}
+@keyframes puff{0%{opacity:0;transform:translateY(6px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.blink,.puff,.move{opacity:0}}</style><g transform="translate(0 0)" shape-rendering="crispEdges"><g class="sway" style="animation-delay:-1.0s"><path fill="#b497e0" d="M10 6h6v2h-6zM12 8h4v2h-4zM8 10h10v2h-10zM8 12h10v2h-10zM8 14h10v2h-10z"/><path fill="#d3c0f0" d="M10 8h2v2h-2z"/><path fill="#6fae8c" d="M8 16h10v2h-10zM8 18h10v2h-10z"/><path fill="#8e6cc4" d="M12 4h2v2h-2z"/></g></g></svg>
